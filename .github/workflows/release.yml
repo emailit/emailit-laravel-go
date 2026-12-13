@@ -98,7 +98,7 @@ jobs:
             ## Installation
 
             ```bash
-            go get github.com/emailit/emailit-laravel-go@${{ github.ref_name }}
+            go get github.com/emailit/emailit-laravel-go/v2@${{ github.ref_name }}
             ```
 
             ## Changes

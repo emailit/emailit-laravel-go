@@ -18,7 +18,7 @@ import (
 	"go.laravel.com/laraveltest"
 	"go.laravel.com/mail"
 
-	emailit "github.com/emailit/emailit-laravel-go"
+	emailit "github.com/emailit/emailit-laravel-go/v2"
 )
 
 func appContext(t *testing.T) context.Context {

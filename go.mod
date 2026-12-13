@@ -1,4 +1,4 @@
-module github.com/emailit/emailit-laravel-go
+module github.com/emailit/emailit-laravel-go/v2
 
 go 1.27
 

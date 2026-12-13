@@ -19,7 +19,7 @@ import (
 )
 
 const (
-	packageVersion = "0.1.0"
+	packageVersion = "2.0.1"
 	userAgent      = "emailit-laravel-go/" + packageVersion
 )
 

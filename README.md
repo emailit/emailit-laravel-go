@@ -1,7 +1,7 @@
 # Emailit Laravel Go
 
 [![Tests](https://img.shields.io/github/actions/workflow/status/emailit/emailit-laravel-go/tests.yml?label=tests&style=for-the-badge&labelColor=111827)](https://github.com/emailit/emailit-laravel-go/actions)
-[![Go Reference](https://img.shields.io/badge/go-reference-blue?style=for-the-badge&labelColor=111827)](https://pkg.go.dev/github.com/emailit/emailit-laravel-go)
+[![Go Reference](https://img.shields.io/badge/go-reference-blue?style=for-the-badge&labelColor=111827)](https://pkg.go.dev/github.com/emailit/emailit-laravel-go/v2)
 [![License](https://img.shields.io/github/license/emailit/emailit-laravel-go?style=for-the-badge&labelColor=111827)](https://github.com/emailit/emailit-laravel-go/blob/main/LICENSE)
 
 [Laravel for Go](https://github.com/laravel/go) integration for the [Emailit](https://emailit.com) Email API. Provides a native `mail.Transport`, typed `mail.TransportOption`s for templates, scheduling, tracking, and metadata, a `laravel.Package` installer, and full access to the official [Emailit Go SDK](https://github.com/emailit/emailit-go).
@@ -14,7 +14,7 @@
 ## Installation
 
 ```bash
-go get github.com/emailit/emailit-laravel-go
+go get github.com/emailit/emailit-laravel-go/v2
 ```
 
 Install the package in `bootstrap/app.go`:
@@ -23,7 +23,7 @@ Install the package in `bootstrap/app.go`:
 package bootstrap
 
 import (
-	emailit "github.com/emailit/emailit-laravel-go"
+	emailit "github.com/emailit/emailit-laravel-go/v2"
 	laravel "go.laravel.com"
 )
 
@@ -110,7 +110,7 @@ Pass Emailit-specific options in `mail.Message.Options`. Options serialize clean
 
 ```go
 import (
-	emailit "github.com/emailit/emailit-laravel-go"
+	emailit "github.com/emailit/emailit-laravel-go/v2"
 	"go.laravel.com/mail"
 )
 
@@ -146,7 +146,7 @@ Access the underlying [`emailit-go/v2`](https://github.com/emailit/emailit-go) S
 ```go
 import (
 	emailitsdk "github.com/emailit/emailit-go/v2"
-	emailit "github.com/emailit/emailit-laravel-go"
+	emailit "github.com/emailit/emailit-laravel-go/v2"
 	"go.laravel.com/web"
 )
 
